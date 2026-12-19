@@ -1533,8 +1533,7 @@ self.C3_ExpressionFuncs = [
 		() => 978,
 		p => {
 			const v0 = p._GetNode(0).GetVar();
-			const v1 = p._GetNode(1).GetVar();
-			return () => ((((v0.GetValue()) > (0) ? 1 : 0)) ? ((14 + (0.86 * v1.GetValue()))) : (0));
+			return () => (100 * Math.sqrt(Math.sqrt((v0.GetValue() / 100))));
 		},
 		() => 100,
 		p => {
@@ -1543,7 +1542,7 @@ self.C3_ExpressionFuncs = [
 		},
 		p => {
 			const v0 = p._GetNode(0).GetVar();
-			return () => C3.clamp(Math.round(v0.GetValue()), 0, 100);
+			return () => Math.round((100 * Math.sqrt((v0.GetValue() / 100))));
 		},
 		p => {
 			const f0 = p._GetNode(0).GetBoundMethod();
