@@ -108,6 +108,8 @@ self.C3_JsPropNameTable = [
 	{leftCableExtraLight: 0},
 	{rightCableLight: 0},
 	{bulbUnitLight: 0},
+	{sourceScreen: 0},
+	{sourceReading: 0},
 	{lightOpacity: 0},
 	{sourceV: 0},
 	{primaryN: 0},
@@ -190,5 +192,7 @@ self.InstanceType = {
 	leftCableLight: class extends self.ISpriteInstance {},
 	leftCableExtraLight: class extends self.ISpriteInstance {},
 	rightCableLight: class extends self.ISpriteInstance {},
-	bulbUnitLight: class extends self.ISpriteInstance {}
+	bulbUnitLight: class extends self.ISpriteInstance {},
+	sourceScreen: class extends self.ISpriteInstance {},
+	sourceReading: class extends self.ITextInstance {}
 }
